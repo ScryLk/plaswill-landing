@@ -39,23 +39,137 @@ export type NewsPost = {
   sourceUrl: string;
   paragraphs: string[];
   cover: NewsCover | null;
+  /** Texto auxiliar acima do botão de CTA */
+  ctaLead?: string;
   /** Botão/link de ação externo ou institucional */
   cta?: {
     label: string;
     href: string;
     external?: boolean;
   };
+  /** Título da galeria de fotos da notícia */
+  galleryTitle?: string;
   /** Galeria de fotos adicionais da notícia */
   gallery?: {
     src: string;
     alt: string;
     caption?: string;
+    width?: number;
+    height?: number;
+    objectPosition?: string;
   }[];
   /** O que foi ajustado ou está pendente neste post. */
   note?: string;
 };
 
 export const newsPosts: NewsPost[] = [
+  {
+    slug: "plaswill-no-evinco-2026-balanco-e-entrega-de-premio",
+    title: "Plaswill no EVINCO 2026: cinco dias de conexão em Panambi e entrega de prêmio",
+    date: "2026-11-26",
+    sourceUrl: "https://plaswill.com.br/noticias/plaswill-no-evinco-2026-balanco-e-entrega-de-premio/",
+    paragraphs: [
+      "Entre os dias 18 e 22 de novembro de 2026, a Plaswill Embalagens participou do EVINCO 2026, no Parque de Eventos de Panambi/RS, celebrando junto à comunidade, clientes e parceiros comerciais a força da indústria local.",
+      "Em nosso estande oficial, apresentamos de perto as linhas de plástico bolha, filme stretch industrial e manual, sacos para lixo, embalagens sob medida e o catálogo completo de soluções para indústria, comércio, agronegócio e saúde.",
+      "Um dos destaques da exposição foi o espaço dedicado à economia circular e à reciclagem mecânica de plásticos: visitantes puderam conhecer as etapas do processo produtivo — da triagem e moagem à aglutinação, extrusão e picotamento — além de observar amostras de resinas recuperadas e produtos finais fabricados em Panambi.",
+      "Durante os cinco dias de feira, diretoria e equipe comercial receberam o público, esclareceram dúvidas técnicas e conduziram o sorteio especial Plaswill | EVINCO. Após o encerramento do evento, o contemplado foi recebido na sede da empresa em Panambi para a entrega oficial da cesta de prêmios.",
+      "Agradecemos a todos que passaram pelo nosso estande, conversaram com a equipe e prestigiaram a Plaswill durante o EVINCO 2026."
+    ],
+    cover: {
+      src: "/images/noticias/evinco-2026/entrega-premio-sede-plaswill.webp",
+      alt: "Entrega da cesta do sorteio EVINCO 2026 na sede da Plaswill Embalagens em Panambi/RS.",
+      width: 1024,
+      height: 576
+    },
+    ctaLead: "Quer conhecer nossas linhas de embalagens apresentadas na feira?",
+    cta: {
+      label: "Solicitar orçamento com o comercial",
+      href: "/#orcamento"
+    },
+    galleryTitle: "Galeria de Fotos — EVINCO 2026",
+    gallery: [
+      {
+        src: "/images/noticias/evinco-2026/estande-oficial-plaswill-evinco.webp",
+        alt: "Estande oficial da Plaswill Embalagens montado no EVINCO 2026.",
+        caption: "Visão geral do estande da Plaswill no EVINCO 2026 com exposição de linhas técnicas e vídeo da fábrica.",
+        width: 576,
+        height: 1024,
+        objectPosition: "center 28%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/entrega-premio-sede-plaswill.webp",
+        alt: "Entrega da cesta do sorteio na frente da sede da Plaswill em Panambi.",
+        caption: "Entrega oficial da cesta de prêmios do sorteio na sede da Plaswill Embalagens em Panambi/RS.",
+        width: 1024,
+        height: 576,
+        objectPosition: "center 25%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/diretoria-estande-evinco.webp",
+        alt: "Direção da Plaswill no estande oficial durante o EVINCO 2026.",
+        caption: "Diretoria presente no estande recepcionando clientes, parceiros e visitantes da feira.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center 20%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/equipe-comercial-estande.webp",
+        alt: "Equipe comercial da Plaswill no estande oficial durante o EVINCO 2026.",
+        caption: "Equipe comercial da Plaswill durante o atendimento aos visitantes no Parque de Eventos.",
+        width: 598,
+        height: 1024,
+        objectPosition: "center 22%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/exposicao-bolha-stretch.webp",
+        alt: "Bobinas de plástico bolha em várias cores e filme stretch expostas no estande.",
+        caption: "Exposição de bobinas de plástico bolha e filme stretch manual e industrial.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/noticias/evinco-2026/resinas-recicladas-e-sacos.webp",
+        alt: "Amostras de resinas recicladas em potes e embalagens de sacos para lixo Plaswill.",
+        caption: "Amostras de aparas e grânulos reciclados ao lado da linha de sacos para lixo.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/noticias/evinco-2026/fluxograma-reciclagem-mecanica.webp",
+        alt: "Banner com fluxograma do processo de reciclagem mecânica de plásticos apresentado no estande.",
+        caption: "Fluxograma ilustrativo do processo de reciclagem mecânica de plásticos apresentado ao público.",
+        width: 1280,
+        height: 960,
+        objectPosition: "center center"
+      },
+      {
+        src: "/images/noticias/evinco-2026/estande-video-institucional.webp",
+        alt: "Estande Plaswill com painel de soluções e tela exibindo a linha de produção fabril.",
+        caption: "Espaço de atendimento com painel de soluções e vídeo das linhas de extrusão da fábrica.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center 20%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/atendimento-mesa-sorteio.webp",
+        alt: "Mesa de atendimento no estande Plaswill com urna do sorteio e catálogo de linhas.",
+        caption: "Espaço de acolhimento no estande durante a programação comercial e cultural da feira.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center 18%"
+      },
+      {
+        src: "/images/noticias/evinco-2026/urna-sorteio-plaswill-evinco.webp",
+        alt: "Urna oficial do sorteio Plaswill | EVINCO sobre a mesa do estande.",
+        caption: "Urna oficial do sorteio Plaswill | EVINCO preparada para a participação dos visitantes.",
+        width: 960,
+        height: 1280,
+        objectPosition: "center center"
+      }
+    ]
+  },
   {
     slug: "plaswill-confirma-presenca-no-evinco-2026",
     title: "Plaswill confirma presença no EVINCO 2026",
@@ -74,11 +188,12 @@ export const newsPosts: NewsPost[] = [
       width: 1200,
       height: 1200
     },
+    ctaLead: "A feira foi encerrada em 22 de novembro:",
     cta: {
-      label: "Conheça a programação no site oficial do EVINCO 2026",
-      href: "https://www.evinco.com.br/",
-      external: true
+      label: "Ver fotos e balanço da participação no EVINCO 2026",
+      href: "/noticias/plaswill-no-evinco-2026-balanco-e-entrega-de-premio"
     },
+    galleryTitle: "Estrutura & Presença em Panambi",
     gallery: [
       {
         src: "/images/evinco/fachada-panambi.webp",

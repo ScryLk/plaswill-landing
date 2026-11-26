@@ -134,36 +134,46 @@ export default async function NoticiaPage({ params }: PageProps) {
         {post.cta ? (
           <div className="news-article__cta">
             <span className="t-caption c-muted">
-              Programação, expositores e atrações do evento:
+              {post.ctaLead ?? "Saiba mais:"}
             </span>
-            <a
-              href={post.cta.href}
-              target={post.cta.external ? "_blank" : undefined}
-              rel={post.cta.external ? "noopener noreferrer" : undefined}
-              className="news-article__cta-btn"
-            >
-              <span>{post.cta.label}</span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-            </a>
+            {post.cta.external ? (
+              <a
+                href={post.cta.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="news-article__cta-btn"
+              >
+                <span>{post.cta.label}</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </a>
+            ) : (
+              <Link href={post.cta.href} className="news-article__cta-btn">
+                <span>{post.cta.label}</span>
+                <span aria-hidden="true">→</span>
+              </Link>
+            )}
           </div>
         ) : null}
 
         {post.gallery && post.gallery.length > 0 ? (
           <section className="news-article__gallery" aria-label="Galeria de fotos">
-            <h2 className="news-article__gallery-title t-subhead">Estrutura & Presença em Panambi</h2>
+            <h2 className="news-article__gallery-title t-subhead">
+              {post.galleryTitle ?? "Galeria de fotos"}
+            </h2>
             <div className="news-article__gallery-grid">
               {post.gallery.map((item, idx) => (
                 <figure key={idx} className="news-article__gallery-item">
                   <Image
                     src={item.src}
                     alt={item.alt}
-                    width={800}
-                    height={450}
+                    width={item.width ?? 800}
+                    height={item.height ?? 600}
                     className="news-article__gallery-img"
+                    style={item.objectPosition ? { objectPosition: item.objectPosition } : undefined}
                   />
                   {item.caption ? (
                     <figcaption className="news-article__gallery-caption t-small c-muted">
