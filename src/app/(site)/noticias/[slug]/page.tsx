@@ -116,7 +116,8 @@ export default async function NoticiaPage({ params }: PageProps) {
               alt={post.cover.alt}
               width={post.cover.width}
               height={post.cover.height}
-              sizes="(min-width: 1024px) 900px, 92vw"
+              quality={95}
+              sizes="(min-width: 1024px) 1200px, 100vw"
               className="news-article__img"
               priority
             />

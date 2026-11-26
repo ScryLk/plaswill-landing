@@ -151,7 +151,8 @@ export function NewsCarousel({ posts }: { posts: NewsPost[] }) {
                       src={post.cover.src}
                       alt={post.cover.alt}
                       fill
-                      sizes="(min-width: 1024px) 380px, (min-width: 640px) 45vw, 90vw"
+                      quality={95}
+                      sizes="(min-width: 1024px) 800px, (min-width: 640px) 760px, 100vw"
                       className="news-card__img"
                     />
                   </span>

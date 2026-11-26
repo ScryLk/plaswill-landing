@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
     // As fotos reais da fábrica, dos equipamentos e dos produtos entram em /public/images.
     // Enquanto não houver fotos, os cards de produto usam os desenhos técnicos em SVG.
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 90, 95],
   },
   async redirects() {
     // A listagem de notícias saiu: os doze posts vivem no carrossel da home,

@@ -78,8 +78,8 @@ export const newsPosts: NewsPost[] = [
     cover: {
       src: "/images/noticias/evinco-2026/capa-evinco-2026.webp",
       alt: "Capa Plaswill no EVINCO 2026: equipe comercial no estande oficial da Plaswill Embalagens.",
-      width: 1200,
-      height: 900
+      width: 1600,
+      height: 1200
     },
     ctaLead: "Quer conhecer nossas linhas de embalagens apresentadas na feira?",
     cta: {
