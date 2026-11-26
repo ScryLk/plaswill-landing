@@ -183,9 +183,9 @@ export const newsPosts: NewsPost[] = [
       "A feira conta com ampla programação comercial, gastronômica e cultural, sendo um ponto de encontro imperdível para toda a região. Convidamos todos a prestigiarem o EVINCO 2026 e a visitarem o estande da Plaswill. Será uma honra receber você!"
     ],
     cover: {
-      src: "/images/noticias/plaswill-confirma-presenca-no-evinco-2026.avif",
+      src: "/images/noticias/plaswill-confirma-presenca-no-evinco-2026.webp",
       alt: "Plaswill confirma presença no EVINCO 2026 em Panambi - RS, de 18 a 22 de Novembro.",
-      width: 1200,
+      width: 1600,
       height: 1200
     },
     ctaLead: "A feira foi encerrada em 22 de novembro:",
