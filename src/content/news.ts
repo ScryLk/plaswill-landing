@@ -76,10 +76,10 @@ export const newsPosts: NewsPost[] = [
       "Agradecemos a todos que passaram pelo nosso estande, conversaram com a equipe e prestigiaram a Plaswill durante o EVINCO 2026."
     ],
     cover: {
-      src: "/images/noticias/evinco-2026/entrega-premio-sede-plaswill.webp",
-      alt: "Entrega da cesta do sorteio EVINCO 2026 na sede da Plaswill Embalagens em Panambi/RS.",
-      width: 1024,
-      height: 576
+      src: "/images/noticias/evinco-2026/capa-evinco-2026.webp",
+      alt: "Capa Plaswill no EVINCO 2026: equipe comercial no estande oficial da Plaswill Embalagens.",
+      width: 1200,
+      height: 900
     },
     ctaLead: "Quer conhecer nossas linhas de embalagens apresentadas na feira?",
     cta: {
@@ -116,8 +116,8 @@ export const newsPosts: NewsPost[] = [
         src: "/images/noticias/evinco-2026/equipe-comercial-estande.webp",
         alt: "Equipe comercial da Plaswill no estande oficial durante o EVINCO 2026.",
         caption: "Equipe comercial da Plaswill durante o atendimento aos visitantes no Parque de Eventos.",
-        width: 598,
-        height: 1024,
+        width: 748,
+        height: 1280,
         objectPosition: "center 22%"
       },
       {
